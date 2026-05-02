@@ -2,6 +2,11 @@
 # Playwright
 node_modules/
 /test-results/
+!/test-results/
+!/test-results/SCRUM-101-checkout-test-report.md
+!/test-results/screenshots/
+!/test-results/screenshots/*
+/test-results/.last-run.json
 /playwright-report/
 /blob-report/
 /playwright/.cache/
